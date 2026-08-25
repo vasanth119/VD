@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 2nd Anniversary 💗</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #120914;
+    color: #fff7fb;
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+/* Floating hearts */
+.bg-heart {
+    position: fixed;
+    bottom: -50px;
+    font-size: 22px;
+    opacity: .18;
+    animation: floatUp linear infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: .2;
+    }
+
+    to {
+        transform: translateY(-115vh) rotate(25deg);
+        opacity: 0;
+    }
+}
+
+section {
+    position: relative;
+    z-index: 1;
+    padding: 80px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+
+    background:
+        radial-gradient(
+            circle at 50% 30%,
+            rgba(255, 105, 180, .22),
+            transparent 35%
+        ),
+        linear-gradient(145deg, #190a18, #08040b);
+}
+
+.hero-content {
+    max-width: 850px;
+    animation: fadeIn 1.8s ease;
+}
+
+.small-title {
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #ffc4df;
+    font-size: 13px;
+}
+
+h1 {
+    font-size: clamp(48px, 9vw, 100px);
+    line-height: 1.05;
+    margin: 20px 0;
+    color: #fff;
+
+    text-shadow:
+        0 0 35px rgba(255, 120, 190, .35);
+}
+
+h2 {
+    font-size: clamp(32px, 5vw, 55px);
+    margin-bottom: 25px;
+    color: #ffd1e6;
+}
+
+.hero-heart {
+    font-size: 70px;
+    animation: heartbeat 1.5s infinite;
+    display: inline-block;
+}
+
+@keyframes heartbeat {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.18);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.12);
+    }
+}
+
+.subtitle {
+    font-size: 20px;
+    color: #f8dbe9;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 999px;
+
+    background: #ff75b7;
+    color: white;
+
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+
+    font-size: 16px;
+    font-family: inherit;
+
+    box-shadow:
+        0 10px 30px rgba(255, 117, 183, .25);
+
+    transition:
+        transform .25s,
+        box-shadow .25s;
+}
+
+.btn:hover {
+    transform: translateY(-3px) scale(1.02);
+
+    box-shadow:
+        0 14px 35px rgba(255, 117, 183, .4);
+}
+
+.center {
+    text-align: center;
+}
+
+/* CARDS */
+
+.date-card,
+.letter-card,
+.little-card,
+.memory-card,
+.surprise-card,
+.gallery-card {
+
+    background: rgba(255,255,255,.055);
+
+    border:
+        1px solid rgba(255, 190, 220, .15);
+
+    border-radius: 25px;
+
+    padding: 30px;
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.25);
+
+    backdrop-filter: blur(10px);
+}
+
+/* DATE */
+
+.date {
+    font-size: clamp(28px, 5vw, 48px);
+    color: #ffb7d8;
+    margin: 10px 0;
+}
+
+/* MEMORY TIMELINE */
+
+.timeline {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 35px;
+    margin-top: 40px;
+}
+
+.memory-card {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(250px, 45%)
+        1fr;
+
+    gap: 30px;
+
+    align-items: center;
+}
+
+.memory-card.reverse {
+
+    grid-template-columns:
+        1fr
+        minmax(250px, 45%);
+}
+
+.memory-card.reverse .memory-image {
+    order: 2;
+}
+
+.memory-card.reverse .memory-text {
+    order: 1;
+}
+
+.memory-image {
+
+    width: 100%;
+
+    height: auto;
+
+    max-height: 560px;
+
+    object-fit: contain;
+
+    background-color: rgba(0, 0, 0, 0.2);
+
+    border-radius: 20px;
+
+    display: block;
+
+    box-shadow:
+        0 12px 35px rgba(0,0,0,.35);
+}
+
+.memory-number {
+
+    color: #ff86bd;
+
+    font-size: 14px;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 8px;
+}
+
+.memory-title {
+
+    font-size: 30px;
+
+    color: #ffe0ed;
+
+    margin-bottom: 15px;
+}
+
+.memory-text p,
+.letter-card p,
+.little-card p,
+.gallery-card p {
+
+    white-space: pre-line;
+
+    color: #f7e8ef;
+
+    font-size: 17px;
+}
+
+/* MEETUP GALLERY GRID */
+
+.meetup-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.gallery-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.gallery-image {
+    width: 100%;
+    height: 380px;
+    object-fit: contain;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.3);
+}
+
+.gallery-title {
+    font-size: 20px;
+    color: #ffe0ed;
+    margin-bottom: 8px;
+}
+
+/* FAVOURITE MEMORY */
+
+.favourite {
+
+    background:
+
+        radial-gradient(
+            circle at 20% 10%,
+            rgba(255,255,255,.12),
+            transparent 30%
+        ),
+
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,.06),
+            rgba(255,130,190,.08)
+        );
+}
+
+.favourite-text {
+
+    font-size:
+        clamp(18px, 2.2vw, 22px) !important;
+
+    line-height: 2;
+}
+
+/* LETTER */
+
+.letter-card {
+
+    max-width: 850px;
+
+    margin: auto;
+}
+
+/* LITTLE WORLD */
+
+.little-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+.little-card {
+
+    min-height: 230px;
+}
+
+.joke {
+
+    color: #ffacd0 !important;
+
+    font-size: 22px !important;
+
+    margin-top: 18px;
+
+    text-align: center;
+}
+
+/* FINAL SURPRISE */
+
+.surprise-area {
+
+    text-align: center;
+}
+
+#surprise {
+
+    display: none;
+
+    margin: 35px auto 0;
+
+    max-width: 800px;
+
+    animation:
+        reveal .9s ease;
+}
+
+@keyframes reveal {
+
+    from {
+        opacity: 0;
+        transform:
+            translateY(25px)
+            scale(.98);
+    }
+
+    to {
+        opacity: 1;
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+.final-note {
+
+    font-size: 22px;
+
+    color: #ffe3ef;
+
+    min-height: 120px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+}
+
+/* FOOTER */
+
+footer {
+
+    position: relative;
+
+    z-index: 1;
+
+    text-align: center;
+
+    padding:
+        60px
+        20px
+        80px;
+
+    color: #ffd1e3;
+}
+
+.forever {
+
+    font-size:
+        clamp(25px, 5vw, 48px);
+
+    margin-top: 15px;
+
+    color: #fff;
+}
+
+.signature-heart {
+
+    font-size: 55px;
+
+    margin-top: 20px;
+}
+
+/* FADE */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform:
+            translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform:
+            translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 750px) {
+
+    section {
+        padding: 65px 16px;
+    }
+
+    .memory-card,
+    .memory-card.reverse {
+
+        grid-template-columns: 1fr;
+    }
+
+    .memory-card.reverse .memory-image,
+    .memory-card.reverse .memory-text {
+
+        order: initial;
+    }
+
+    .little-grid,
+    .meetup-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .date-card,
+    .letter-card,
+    .little-card,
+    .memory-card,
+    .surprise-card,
+    .gallery-card {
+
+        padding: 22px;
+    }
+}
+</style>
+</head>
+
+
+<body>
+
+<!-- FLOATING 💗 HEARTS -->
+
+<div class="bg-heart"
+style="left:5%;animation-duration:12s;animation-delay:0s;">
+💗
+</div>
+
+<div class="bg-heart"
+style="left:18%;animation-duration:15s;animation-delay:3s;">
+💗
+</div>
+
+<div class="bg-heart"
+style="left:33%;animation-duration:11s;animation-delay:1s;">
+💗
+</div>
+
+<div class="bg-heart"
+style="left:52%;animation-duration:16s;animation-delay:5s;">
+💗
+</div>
+
+<div class="bg-heart"
+style="left:70%;animation-duration:13s;animation-delay:2s;">
+💗
+</div>
+
+<div class="bg-heart"
+style="left:88%;animation-duration:17s;animation-delay:4s;">
+💗
+</div>
+
+
+<!-- 1. OPENING -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<div class="small-title">
+26 August 2024 → 26 August 2026
+</div>
+
+<div class="hero-heart">
+💗
+</div>
+
+<h1>
+Happy 2nd Anniversary,
+<br>
+Kutta Ma
+</h1>
+
+<p class="subtitle">
+
+Two years of memories,
+laughter, little fights,
+silly jokes, beautiful moments
+and a love that keeps growing. 💗
+
+</p>
+
+<a class="btn" href="#journey">
+Open Our Story 💗
+</a>
+
+</div>
+
+</section>
+
+
+<!-- 2. OUR TWO YEARS -->
+
+<section id="journey">
+
+<div class="center">
+
+<div class="small-title">
+Our Beginning
+</div>
+
+<h2>
+Two Years Together 💗
+</h2>
+
+<div class="date-card">
+
+<div class="date">
+26 August 2024
+</div>
+
+<div>
+Our story began 💗
+</div>
+
+<div style="font-size:35px;margin:12px;">
+↓
+</div>
+
+<div class="date">
+26 August 2026
+</div>
+
+<div>
+Our 2nd Love Anniversary 💗
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- 3. SPECIAL MEMORIES -->
+
+<section id="memories">
+
+<div class="center">
+
+<div class="small-title">
+The moments I keep close
+</div>
+
+<h2>
+Our Special Memories 💗
+</h2>
+
+</div>
+
+
+<div class="timeline">
+
+
+<!-- MEMORY 01 -->
+
+<article class="memory-card">
+
+<img
+class="memory-image"
+src="first_memory.JPEG"
+alt="Our first photography"
+>
+
+<div class="memory-text">
+
+<div class="memory-number">
+Memory 01 💗
+</div>
+
+<div class="memory-title">
+Our First Photography
+</div>
+
+<p>
+This where our first photography begins on dec 25 2024and this  selfie photography i cannot forgot on my whole even if we take thousand this photo we take together will always be my favourote selfie photo
+</p>
+
+</div>
+
+</article>
+
+
+<!-- MEMORY 02 -->
+
+<article class="memory-card reverse">
+
+<img
+class="memory-image"
+src="heartful_walk.JPEG"
+alt="Walking together on Thanjavur Road"
+>
+
+<div class="memory-text">
+
+<div class="memory-number">
+Memory 02 💗
+</div>
+
+<div class="memory-title">
+A Heartful Walk
+</div>
+
+<p>
+This is one of my  favourate photo and favourate moment that we walk on the thanja ur road about to visit a park this one of heartful moment of my life
+</p>
+
+</div>
+
+</article>
+
+
+</div>
+
+</section>
+
+
+<!-- NEW SECTION: OUR MEETUP JOURNEY AND FUNNY MOMENTS -->
+
+<section id="meetup-journey">
+
+<div class="center">
+
+<div class="small-title">
+Our Adventures Together
+</div>
+
+<h2>
+OUR Meetup Journey and Funny Moments 💗
+</h2>
+
+</div>
+
+<div class="meetup-grid">
+
+<!-- Photo 1: Market Selfie -->
+<div class="gallery-card">
+<img class="gallery-image" src="meetup_market.JPEG" alt="Out in the market together">
+<div class="gallery-title">Street Walks & Silly Faces 💗</div>
+<p>Every small outing becomes a funny and beautiful memory with you!</p>
+</div>
+
+<!-- Photo 2: Bus ride on 31 March 2025 -->
+<div class="gallery-card">
+<img class="gallery-image" src="meetup_bus_march.JPEG" alt="Bus ride on 31 March 2025">
+<div class="gallery-title">Travel Memories 💗</div>
+<p>March 31, 2025 - Sitting right next to each other on long bus rides!</p>
+</div>
+
+<!-- Photo 3: Cute filter in bus -->
+<div class="gallery-card">
+<img class="gallery-image" src="meetup_butterfly.JPEG" alt="Butterfly filter selfie">
+<div class="gallery-title">Sweet & Cozy Moments 💗</div>
+<p>Leaning on each other and snapping silly filter pictures along the way.</p>
+</div>
+
+<!-- Photo 4: Bus window selfie -->
+<div class="gallery-card">
+<img class="gallery-image" src="meetup_bus_window.JPEG" alt="Bus ride window selfie">
+<div class="gallery-title">Every Journey With You 💗</div>
+<p>Smiling through every bus ride, making every second together count.</p>
+</div>
+
+<!-- Photo 5: Bus ride in pink -->
+<div class="gallery-card">
+<img class="gallery-image" src="meetup_bus_pink.JPEG" alt="Bus trip together">
+<div class="gallery-title">Simple Joys 💗</div>
+<p>Just sitting side-by-side, sharing quiet smiles and big happiness.</p>
+</div>
+
+<!-- Photo 6: Park garden selfie -->
+<div class="gallery-card">
+<img class="gallery-image" src="meetup_garden.JPEG" alt="Outdoor park selfie">
+<div class="gallery-title">Park Date & Sunshine 💗</div>
+<p>Enjoying the quiet greenery and endless conversations together.</p>
+</div>
+
+<!-- Photo 7: Shying away on park bench -->
+<div class="gallery-card">
+<img class="gallery-image" src="meetup_bench_shy.JPEG" alt="Shy laugh on bench">
+<div class="gallery-title">The Cute & Shy Laughs 💗</div>
+<p>When you shyly cover your face and laugh—my absolute favorite view!</p>
+</div>
+
+<!-- Photo 8: Park bench view -->
+<div class="gallery-card">
+<img class="gallery-image" src="meetup_bench_park.JPEG" alt="Sitting on park bench">
+<div class="gallery-title">Bench Whispers 💗</div>
+<p>Sitting under the shade, laughing and making silly jokes all day long.</p>
+</div>
+
+<!-- Photo 9: Playing around on bench -->
+<div class="gallery-card">
+<img class="gallery-image" src="meetup_playful.JPEG" alt="Playful moment on bench">
+<div class="gallery-title">Playful Teasing 💗</div>
+<p>Always teasing each other, hiding smiles, and having the best time!</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- 4. FAVOURITE MEMORY -->
+
+<section id="favourite">
+
+<div class="center">
+
+<div class="small-title">
+The moment I can never forget
+</div>
+
+<h2>
+My Favourite Memory 💗
+</h2>
+
+</div>
+
+
+<div class="memory-card favourite">
+
+<div
+class="memory-text"
+style="grid-column:1 / -1;"
+>
+
+<p class="favourite-text">
+
+my favourte  memory was that i fell harder on you one random day firstly i watch you on everday on video meet but that particular  day there is a colour that i cannot forgot the white colour when on that day i was about come to open your screen and i click to watch at that moment i was stunned and mesmerizing ,you wear the white colour top and white colour shall you look like a beautiful waterflow like a crystal glass that fell from the top of the waterfall and you fall it on me like a scaterred  water in one stream of water that fell on that feeling i cannot forgot and at the same time there is a small wind from your opposite fan wind speed smasing  on you crct  your hair at that moment i decided that i want you in my live forever and i cannot forgot that moment even in the last 7 minutes of my life that memorie will come first
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- 5. LETTER -->
+
+<section id="letter">
+
+<div class="center">
+
+<div class="small-title">
+From my heart
+</div>
+
+<h2>
+A Letter For You 💗
+</h2>
+
+</div>
+
+
+<div class="letter-card">
+
+<p>
+
+Heyyyy deva this our 2nd aniversary and i want this aniversary forever with you so dont leave me even for any hardships and i will stand besides you any situation even everyone against with and no one besides with you i will always be with you forver da ma we will face every hardships and successfull in our life and   after that we will travel across the wolrd to exlpore and in every special moments we will celebrate and party together da kutta ma
+
+</p>
+
+</div>
+
+</section>
+
+
+<!-- 6. OUR LITTLE WORLD -->
+
+<section id="little-world">
+
+<div class="center">
+
+<div class="small-title">
+Our cute & silly side
+</div>
+
+<h2>
+Our Little World 💗
+</h2>
+
+</div>
+
+
+<div class="little-grid">
+
+
+<div class="little-card">
+
+<p>
+
+the cute moment is with you was when we go to the restaurant and eat togehter the chicken briyani and that moment  you in so fear like if anyone knows  watches you in that fear completely but that moment i was little bit laugh at you and exact that moment when i  sit besides you  and try to feed you resist but that i was laugh and try so harder and in the feed you will appetite it that will very cute and funny heartfell moment to me and one joke that i make fun of you nadu sottaiiiiiiiii
+
+</p>
+
+</div>
+
+
+<div class="little-card">
+
+<p>
+
+there is one joke when i everytime i watch that reel i was in complete that dialogue ohhhhhhhhhhhhhhhh babe you had a crush on me its embarassing we are commited you  will tell but still hahahahahahhaha
+
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- 7. FINAL SURPRISE -->
+
+<section id="final-surprise">
+
+<div class="surprise-area">
+
+<div class="small-title">
+One last thing 💗
+</div>
+
+<h2>
+Final Surprise 💗
+</h2>
+
+
+<div class="surprise-card">
+
+<p style="font-size:18px;color:#f8dbe9;">
+
+There is one special note waiting for you. 💗
+
+</p>
+
+<br>
+
+
+<button
+class="btn"
+onclick="revealSurprise()"
+>
+
+Open My Final Surprise 💗
+
+</button>
+
+
+<div id="surprise">
+
+<div class="final-note">
+
+<span>
+
+YOUR FINAL SURPRISE MESSAGE WILL BE ADDED HERE 💗
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FINAL ENDING -->
+
+<footer>
+
+<div>
+Thank you for being part of every beautiful memory. 💗
+</div>
+
+<div class="forever">
+
+forever kutta ma and valandha maadu
+
+</div>
+
+<div class="signature-heart">
+💗
+</div>
+
+</footer>
+
+
+<script>
+
+function revealSurprise() {
+
+const surprise =
+document.getElementById("surprise");
+
+surprise.style.display = "block";
+
+setTimeout(() => {
+
+surprise.scrollIntoView({
+behavior: "smooth",
+block: "center"
+});
+
+}, 100);
+
+}
+
+</script>
+
+
+</body>
+</html>
